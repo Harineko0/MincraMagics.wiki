@@ -36,9 +36,7 @@
         "Name": "{\"text\":\"Example Item\",\"color\":\"white\",\"bold\":true,\"italic\":false}",
         "Lore":[
           "{\"text\":\"This is a example item.\",\"color\":\"gray\",\"italic\":false}"]},
-      "CustomModelData":114514,
-      "MincraMagics":{
-        "id":"example"}
+      "CustomModelData":114514
     },
     "recipe": {
       "shape": [
