@@ -1,1 +1,2 @@
-Welcome to the MincraMagics wiki!
+# 一般向けwiki
+* [Commands](./Commands)
