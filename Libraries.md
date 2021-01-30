@@ -1,5 +1,5 @@
 [1. MincraParticle](#mincraparticle-魔法陣などの生成)
-   - [1.1. 魔法陣の生成方法](https://github.com/Harineko0/MincraMagics/wiki/Libraries#魔法陣の生成方法)
+   - [1.1. 魔法陣の生成方法](#魔法陣の生成方法)
    - 1.2. 基本図形の生成方法
    - 1.2. 回転
    - 1.3. メソッドの追加
