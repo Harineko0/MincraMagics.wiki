@@ -1,4 +1,4 @@
-[1. MincraParticle](#mincraparticle-魔法陣などの生成)
+[1. MincraParticle](#mincraparticle)
    - [1.1. 魔法陣の生成方法](#魔法陣の生成方法)
    - 1.2. 基本図形の生成方法
    - 1.2. 回転
