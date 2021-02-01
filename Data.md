@@ -29,7 +29,11 @@
 id： String アイテムID
 mcr_id: String MincraMagics内で管理するID
 nbt: Compound NBTタグを記述(外部ツールからコピペ等可)
+craftable: boolean クラフト可能かどうか
 recipe: Compound レシピ情報を記述
+├ shape: StringArray レシピの形を(Char×3)×3で記述
+├ ingredient: Compound レシピの材料を記述
+   └ "‹Char›"
 ```
 
 例)
