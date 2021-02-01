@@ -25,6 +25,13 @@
 |shape |レシピの形を指定 (詳しくは例を参照) |
 |ingredient |shapeで指定した文字に対応する材料をmcid又はmcr_idで設定 |
 
+```
+id： String アイテムID
+mcr_id: String MincraMagics内で管理するID
+nbt: Compound NBTタグを記述(外部ツールからコピペ等可)
+recipe: Compound レシピ情報を記述
+```
+
 例)
 ```json
 [
