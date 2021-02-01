@@ -4,7 +4,7 @@
       - [1.2.1. 線分](#線分)
       - [1.2.2. 円](#円)
       - [1.2.3. 星](#星)
-   - 1.2. 回転
+   - [1.2. 回転(テスト版)](#回転)
    - 1.3. メソッドの追加
 
 # MincraParticle
@@ -51,3 +51,17 @@ Location location2 = player2.getLocation();
 # particle: パーティクルの種類 / count: 1点に描画するパーティクルの量 / offset: パーティクルのバラつき / distanceBetween: 1点同士の距離
 mincraParticle.drawLine(<particle>, location1, location2, <count>, <offset>, <speed>, <distanceBetween>);
 ```
+
+### 円
+```java
+// MincraParticleのインスタンスを生成
+MincraParticle mincraParticle = new MincraParticle();
+
+//円を生成
+mincraParticle.drawCircle(particle, location, count, offset, speed, radius, amount);
+
+```
+
+
+## 回転
+生成する図形を指定した角度に回転させます。
