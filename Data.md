@@ -16,51 +16,46 @@
 
 3. `{}`でオブジェクトを作成し、その中に情報を記述します。
 
-| key | value |
-| ------------- | ------------- |
-|id |マイクラのアイテムID |
-|mcr_id |MincraMagics内で割り当てるID |
-|nbt |アイテムのnbtタグ |
-|recipe |レシピを追加する場合はここに |
-|shape |レシピの形を指定 (詳しくは例を参照) |
-|ingredient |shapeで指定した文字に対応する材料をmcid又はmcr_idで設定 |
-
 ```
-id： String アイテムID
-mcr_id: String MincraMagics内で管理するID
-nbt: Compound NBTタグを記述(外部ツールからコピペ等可)
-craftable: boolean クラフト可能かどうか
-recipe: Compound レシピ情報を記述
-├ shape: StringArray レシピの形を(Char×3)×3で記述
-├ ingredient: Compound レシピの材料を記述
-   └ "‹Char›"
+id (String) : アイテムID
+mcr_id (String) : MincraMagics内で管理するID
+nbt (Compound) : NBTタグを記述(外部ツールからコピペ等可)
+craftable (boolean) : クラフト可能かどうか
+recipe (Compound) : レシピ情報を記述
+ ├ shape (Array<String>) : レシピの形を(Char×3)×3で記述
+ ├ ingredient (Compound) : レシピの材料を記述
+ │  └ <Char> (String) : shapeで記述した文字に対応するアイテムID
+ └ show (boolean) : デフォルトでレシピ本に記載するかどうか
 ```
 
 例)
 ```json
-[
-  {
-    "id": "apple",
-    "mcr_id": "example",
-    "nbt": {
-      "display":{
-        "Name": "{\"text\":\"Example Item\",\"color\":\"white\",\"bold\":true,\"italic\":false}",
-        "Lore":[
-          "{\"text\":\"This is a example item.\",\"color\":\"gray\",\"italic\":false}"]},
-      "CustomModelData":114514
-    },
-    "recipe": {
-      "shape": [
-        " a ",
-        "aba",
-        " a "],
-      "ingredient": {
-        "a": "red_dye",
-        "b": "apple"
-      }
+[{
+  "id": "blaze_rod",
+  "mcr_id": "rod_move_1",
+  "nbt": {
+    "display":{
+      "Name":"{\"text\":\"翠水晶の杖lv1\",\"color\":\"green\",\"bold\":true,\"italic\":false}",
+      "Lore":[]},
+    "CustomModelData": 10000,
+    "MincraMagics":{
+      "type": "rod"
     }
+  },
+  "craftable": true,
+  "recipe": {
+    "shape": [
+      " fe",
+      " bf",
+      "b  "],
+    "ingredient": {
+      "f": "feather",
+      "e": "emerald",
+      "b": "blaze_rod"
+    },
+    "show": true
   }
-]
+}]
 ```
 
 ## アイテムの取得
