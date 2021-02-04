@@ -1,10 +1,11 @@
-**一般向け**
-* [Home](.)
-* [Commands](./Commands)
-
-***
-
-**開発者向け**
-* [Information](./Information)
-* [Data](./Data)
-* [Libraries](./Libraries)
+******
+* [ホーム](.)
+* [コマンド](./Commands)
+* [導入方法](./Information)
+* [規則](./Rules)
+******
+* [各種データ](./Data)
+* [ライブラリ](./Libraries)
+******
+* [魔法杖の作り方](./MagicRod)
+* [モブの作り方](./CustomMob)
