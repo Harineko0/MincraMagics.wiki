@@ -5,6 +5,6 @@
 ***
 
 **開発者向け**
-* [Informations](./Informations)
+* [Information](./Information)
 * [Data](./Data)
 * [Libraries](./Libraries)
