@@ -1,5 +1,3 @@
-******
-
 ## [Commands](./Commands)
 MincraMagicsで使用するコマンドの一覧があります。
 
