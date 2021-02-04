@@ -1,13 +1,24 @@
-## [Commands](./Commands)
+### [コマンド](./Commands)
 MincraMagicsで使用するコマンドの一覧があります。
 
-## [Information](./Information)
+### [導入方法](./Information)
 MincraMagicsの導入方法などについて説明します。
+
+### [規則](./Rules)
+コーディングやコミット、ブランチの分け方などの規則を説明します。
 
 ******
 
-## [Data](./Data)
+### [各種データ](./Data)
 追加アイテムやスキルの情報、リソースパックなどについて説明します。
 
-## [Libraries](./Libraries)
+### [ライブラリ](./Libraries)
 MincraMagicsで実装しているライブラリの使い方を説明します。
+
+######
+
+### [魔法杖の作り方](./MagicRod)
+魔法杖の作り方を説明します。
+
+### [カスタムモブの作り方](./CustomMob)
+カスタムモブの作り方を説明します。
