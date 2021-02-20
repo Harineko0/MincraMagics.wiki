@@ -5,6 +5,7 @@
 * [規則](./Rules)
 ******
 * [各種データ](./Data)
+* [リソースパック](./ResourcePack)
 * [ライブラリ](./Libraries)
 ******
 * [魔法杖の作り方](./MagicRod)
