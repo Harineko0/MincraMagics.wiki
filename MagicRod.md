@@ -57,7 +57,8 @@ public class XXXRod implements PlayerUseMagicRodEvent {
 
         }
     }
-}```
+}
+```
 
 # リスナー登録
 MincraMagics.java(メインクラス)に処理をリスナー登録を加筆します。
